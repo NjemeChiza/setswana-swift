@@ -3,6 +3,8 @@
 !*/
 !.gitignore
 !CITATION.cff
+!WHISPER-LICENSE.txt
+!s26-manifest.json
 !*.md
 !*.py
 .env*/

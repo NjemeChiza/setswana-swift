@@ -1,0 +1,36 @@
+{
+  "package": "org.setswana.meeting.swift",
+  "directory": "large-dsfsi-30s-v1",
+  "files": [
+    {
+      "name": "enc38.bin",
+      "bytes": 727056384,
+      "sha256": "99f48d4416f1fee394cd1f53b520c92551e64d16d0a94eb57a9cd6ad034ea3b3"
+    },
+    {
+      "name": "dec38.bin",
+      "bytes": 294678528,
+      "sha256": "1f05039491960aff25b4dde03aeb8b6c648b1faacb9c94038ebd410c1edd6674"
+    },
+    {
+      "name": "frontend.bin",
+      "bytes": 242008,
+      "sha256": "a23bb75676f795440aea70d5b7382c0dc39bd9b6d3ce2c0dca00878a64608e7d"
+    },
+    {
+      "name": "alignment.bin",
+      "bytes": 436887,
+      "sha256": "17b54cafc6c4e50620eda27a8fd722ee965b9508e00bcd869696a886f53f5e12"
+    },
+    {
+      "name": "languages.i32",
+      "bytes": 400,
+      "sha256": "a534d8bcd613bca4184b34777342eca2e3c81f69f3fc3f7ab51ddc9eb9fa605e"
+    },
+    {
+      "name": "bridge.txt",
+      "bytes": 347,
+      "sha256": "0a38669512c0597de3098f43ee4e6d5b0078b18ecc544e90aef3378974eeef70"
+    }
+  ]
+}

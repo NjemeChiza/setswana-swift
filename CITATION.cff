@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this research snapshot and specify the model, evaluation panel and Git revision used."
+title: "Setswana Swift: Offline Setswana speech recognition and English translation"
+authors:
+  - name: "Setswana Swift contributors"
+version: "2026.12.14"
+repository-code: "https://github.com/NjemeChiza/setswana-swift"
+keywords:
+  - Setswana
+  - Tswana
+  - speech recognition
+  - code-switching
+  - machine translation
+  - low-resource languages
+  - Android
+  - Whisper Large v3 Turbo
+  - Qualcomm QNN
+  - Galaxy S26 Ultra
