@@ -1,0 +1,11 @@
+# Keep this research snapshot limited to text and reviewed Python sources.
+*
+!*/
+!.gitignore
+!CITATION.cff
+!*.md
+!*.py
+.env*/
+.venv*/
+private/
+__pycache__/
