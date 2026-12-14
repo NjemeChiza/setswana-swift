@@ -4,7 +4,7 @@
 
 **What this is.** A device-specific speech recognition pack for Setswana Swift. It turns 16 kHz mono speech into source-language tokens and alignment data. A compatible Android host must turn those outputs into captions. The pack alone cannot run as an Android application or load through Hugging Face Transformers.
 
-**Who built what.** [DSFSI](https://huggingface.co/dsfsi-anv/whisper-large-v3-turbo-anv-tsn) fine-tuned [OpenAI Whisper Large v3 Turbo](https://huggingface.co/openai/whisper-large-v3-turbo) on South African Next Voices speech. Setswana Swift adapted that recognizer for Qualcomm QNN, tested compiler configurations, and integrated the selected encoder and cached decoder into the phone caption pipeline. This conversion did not train a new checkpoint. The upstream card lists MIT terms. See the [Whisper notice](../WHISPER-LICENSE.txt).
+**Who built what.** [DSFSI](https://huggingface.co/dsfsi-anv/whisper-large-v3-turbo-anv-tsn) fine-tuned [OpenAI Whisper Large v3 Turbo](https://huggingface.co/openai/whisper-large-v3-turbo) on South African Next Voices speech. Setswana Swift adapted that recognizer for Qualcomm QNN, tested compiler configurations, and integrated the selected encoder and cached decoder into the phone caption pipeline. This conversion did not train a new checkpoint. The upstream card lists MIT terms. See the [Whisper notice](../third-party/WHISPER-LICENSE.txt).
 
 ## Compatibility
 
@@ -42,6 +42,8 @@ The verifier reads the ZIP without extracting it. It checks the entire archive a
 4. Try a short recording you have permission to use. Inspect the source caption before judging the English translation. Translation runs separately on the CPU.
 
 ## How the optimization works
+
+The [reference implementation](../s26/README.md) includes the C++ inference worker, feature extraction, Java windowing and token alignment. It documents the host protocol and compiler settings.
 
 Swift detects speech and passes audio to a separate native process. The frontend prepares a 30-second model input. The NPU runs the encoder once per window and reuses cached attention state as the decoder predicts tokens. The decoder stops at the end token or its 199-call limit. Swift aligns tokens to speech and removes overlap between adjacent captions.
 

@@ -3,7 +3,10 @@
 !*/
 !.gitignore
 !CITATION.cff
-!WHISPER-LICENSE.txt
+!third-party/WHISPER-LICENSE.txt
+!s26/*.cpp
+!s26/*.hpp
+!s26/*.java
 !s26-manifest.json
 !*.md
 !*.py

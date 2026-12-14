@@ -8,7 +8,7 @@ Swift is an Android research app with a Windows review companion. The aim is to 
 
 ### Galaxy S26 Ultra · Setswana Whisper Large v3 Turbo
 
-[Model download and releases](https://github.com/NjemeChiza/setswana-swift/releases) · [Installation and hardware requirements](cards/s26-npu.md) · [Checksums](s26-manifest.json)
+[Model download and releases](https://github.com/NjemeChiza/setswana-swift/releases) · [Installation and hardware requirements](cards/s26-npu.md) · [Reference implementation](s26/README.md) · [Checksums](s26-manifest.json)
 
 The S26 pack runs DSFSI’s Setswana recognizer on the Qualcomm SM8850 neural processing unit (NPU). It requires a compatible Setswana Swift runtime. The download contains compiled speech models and supporting files. The Android app, Qualcomm runtime, translator, recordings and training data are separate.
 
@@ -51,3 +51,7 @@ Use [CITATION.cff](CITATION.cff) for project attribution. Link the relevant mode
 ## Contributing
 
 Useful contributions include reproducible scoring tests, Android timing measurements and bilingual review of examples cleared for sharing. Include the model revision, device, decoding mode and reference version with a result. Please keep meeting recordings, identifying details and private transcripts out of issues and pull requests.
+
+## Attribution
+
+The [Whisper MIT notice](third-party/WHISPER-LICENSE.txt) covers the upstream Whisper component. This snapshot has no project-wide license. See the [model card](cards/s26-npu.md) for DSFSI attribution and runtime dependencies.
